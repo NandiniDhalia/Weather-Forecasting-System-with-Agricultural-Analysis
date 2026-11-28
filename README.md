@@ -6,18 +6,18 @@ An interactive web-based weather forecasting and agricultural decision-support a
 
 ## Key Features & Functional Levels
 
-### 1. Basic Weather (Public Access)
+### 1. Basic Weather
 * **Location Search & Validation:** Validates city and Indian state inputs before displaying weather data to prevent false matches.
 * **Current Weather Conditions:** Displays temperature, feels-like temperature, relative humidity, wind speed, wind direction, atmospheric pressure, precipitation, and weather condition icons.
 * **7-Day Forecast Summary:** Tabular daily forecast with maximum/minimum temperatures, precipitation volume (`mm`), precipitation probability (`%`), and maximum wind speed.
 * **General Weather Recommendations:** Actionable day-to-day advisories based on temperature, rainfall probability, humidity, and wind speed.
 
-### 2. Advanced Weather (Authorised Users)
+### 2. Advanced Weather
 * **7-Day Temperature Trends:** Line chart comparing daily minimum and maximum forecast temperatures.
 * **Daily Precipitation Probability:** Bar chart illustrating daily rainfall likelihood over the 7-day forecast window.
 * **Daily Average Humidity Trend:** Aggregated daily humidity curve derived from hourly forecast records.
 
-### 3. Agricultural Analysis (Authorised Users)
+### 3. Agricultural Analysis
 Combines real-time and forecast weather data with regional agro-climatic zone, soil type, and crop reference data stored locally in `agr_loc.db` to generate **seven indicative indicators**:
 
 * **Weather-Related Agricultural Risks:**
